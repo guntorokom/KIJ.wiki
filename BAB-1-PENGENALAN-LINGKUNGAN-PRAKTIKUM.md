@@ -134,10 +134,11 @@ Pada bagian ini, tulislah kesimpulan apa saja yang didapat dari hasil melaksanak
 \`\`\`
 
 
-
+Tulis Disini
 
 
 \`\`\`
+
 **1.6. EVALUASI**
 1. Jelaskan mengapa bisa jadi terdapat beberapa metode yang berbeda untuk mewujudkan instalasi suatu software/platform yang sama.
 1. Jelaskan keunggulan dan kelemahan metode virtualisasi.
