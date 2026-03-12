@@ -131,6 +131,13 @@ Berikut ini adalah langkah-langkah untuk menginstal Gobuster.
 **1.5. KESIMPULAN**
 Pada bagian ini, tulislah kesimpulan apa saja yang didapat dari hasil melaksanakan kegiatan-kegiatan pada bab ini.> 
 
+\`\`\`
+
+
+
+
+
+\`\`\`
 **1.6. EVALUASI**
 1. Jelaskan mengapa bisa jadi terdapat beberapa metode yang berbeda untuk mewujudkan instalasi suatu software/platform yang sama.
 1. Jelaskan keunggulan dan kelemahan metode virtualisasi.
