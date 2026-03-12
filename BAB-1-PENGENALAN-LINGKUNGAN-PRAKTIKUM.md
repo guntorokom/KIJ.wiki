@@ -120,6 +120,7 @@ hendak digunakan.
 1. Anda dapat pula menginstal software tambahan yang Anda butuhkan dari repository Kali Linux.
 
 **Instalasi Gobuster**
+
 Berikut ini adalah langkah-langkah untuk menginstal Gobuster.
 1. Kunjungi halaman github Gobuster di https://github.com/OJ/gobuster.
 1. Buka bagian “Easy Installation” (https://github.com/OJ/gobuster#easy-installation).
