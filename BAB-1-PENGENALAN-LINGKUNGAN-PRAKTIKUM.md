@@ -1,4 +1,3 @@
-# BAB 1 PENGENALAN LINGKUNGAN PRAKTIKUM
 
 Bab ini membahas tentang lingkungan percobaan yang digunakan dalam praktikum Keamanan Informasi. Lingkungan praktikum yang ditentukan diharapkan dapat membantu mahasiswa mempraktikkan dan mengimplementasikan berbagai konsep dan teknologi yang telah dipelajari dalam perkuliahan. Dalam bab ini dijelaskan tentang lingkungan praktikum, serta pengenalan dasar dan instalasi tools.
 
