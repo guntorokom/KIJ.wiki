@@ -95,12 +95,15 @@ Langkah-langkah instalasi Docker (ketika OS Linux sudah dijalankan)
 `sudo apt install docker-compose`
 
 **Instalasi Ubuntu Linux**
+
 Instalasi sistem operasi Ubuntu Linux dapat dilakukan dalam beberapa macam opsi, antara lain:
 
 * **Virtual Machine (VM)**
+
 Menginstal Ubuntu di dalam software virtualisasi seperti VirtualBox dan sejenisnya mempunyai kelebihan berupa mudah dikonfigurasi dan dihapus, tidak perlu memodifikasi partisi fisik storage, serta dapat menjalankan beberapa sistem operasi secara bersamaan. Namun, cara ini membutuhkan resource komputer yang lebih banyak.
 
 * **Dual Boot**
+
 Opsi ini ditempuh dengan jalan menginstal Ubuntu di partisi storage drive yang sama dengan sistem operasi lain (misalnya Windows). Kelebihan opsi ini ialah kinerja Ubuntu optimal karena dapat mengakses hardware komputer secara langsung.
 
 * **Live USB/CD**
@@ -113,6 +116,7 @@ Lakukan instalasi yang sesuai dengan kebutuhan percobaan dan kapasitas komputer 
 hendak digunakan.
 
 **Instalasi Kali Linux**
+
 1. Kunjungi situs web resmi Kali Linux (https://www.kali.org) dan unduh file ISO terbaru yang sesuai dengan kebutuhan. Selain menyediakan file ISO, situs web Kali Linux juga menyediakan “pre-built images” untuk dapat secara langsung dijalankan pada aplikasi virtual machine.
 1. Gunakan file ISO hasil unduhan Anda untuk melakukan booting pada perangkat tempat Kali Linux hendak diinstal.
 1. Ikuti petunjuk di layar untuk menyelesaikan proses instalasi. Anda akan diminta untuk memilih partisi hard disk, mengatur password, konfigurasi jaringan, dan sebagainya.
