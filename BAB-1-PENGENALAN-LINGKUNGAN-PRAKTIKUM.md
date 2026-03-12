@@ -124,11 +124,11 @@ Berikut ini adalah langkah-langkah untuk menginstal Gobuster.
 
 `sudo apt-get update`
 
-1. Jalankan perintah berikut untuk menginstal Gobuster:
+2. Jalankan perintah berikut untuk menginstal Gobuster:
 
 `sudo apt-get install gobuster`
 
-1. Tunggu proses instalasi selesai.
+3. Tunggu proses instalasi selesai.
 
 **1.5. KESIMPULAN**
 Pada bagian ini, tulislah kesimpulan apa saja yang didapat dari hasil melaksanakan kegiatan-kegiatan pada bab ini.
