@@ -8,18 +8,15 @@ Bab ini membahas tentang lingkungan percobaan yang digunakan dalam praktikum Kea
 Ada kalanya, upaya mewujudkan entitas-entitas seperti server, jaringan, host, sistem operasi, dan sebagainya secara fisik untuk memenuhi kebutuhan sistem mengalami kendala dan keterbatasan. Virtualisasi merupakan sebuah cara merepresentasikan entitas-entitas tersebut secara virtual, bukan secara fisik, di dalam perangkat fisik dengan kapasitas yang sesuai.
 
 Virtualisasi dapat dilaksanakan dalam berbagai platform yang berbeda, seperti:
-● Hypervisor : virtualisasi beberapa sistem operasi dalam satu perangkat keras/fisik
-● Container : mengemas aplikasi tertentu bersama seluruh dependensinya
-● “Serverless” : bukan “tanpa server” secara harfiah, melainkan pemanfaatan sumber daya server tanpa perlu mengelola secara mandiri server tersebut
+* Hypervisor : virtualisasi beberapa sistem operasi dalam satu perangkat keras/fisik
+* Container : mengemas aplikasi tertentu bersama seluruh dependensinya
+* “Serverless” : bukan “tanpa server” secara harfiah, melainkan pemanfaatan sumber daya server tanpa perlu mengelola secara mandiri server tersebut
 
-Dalam beberapa percobaan praktikum Keamanan Informasi, diperlukan pemanfaatan
-platform-platform virtualisasi dalam bentuk hypervisor maupun container. Hypervisor
-–khususnya hosted hypervisor– digunakan untuk menjalankan sistem operasi seperti Ubuntu
-Linux dan Kali Linux secara virtual. Perangkat lunak hypervisor yang dapat digunakan antara
+Dalam beberapa percobaan praktikum Keamanan Informasi, diperlukan pemanfaatan platform-platform virtualisasi dalam bentuk hypervisor maupun container. Hypervisor –khususnya hosted hypervisor– digunakan untuk menjalankan sistem operasi seperti Ubuntu Linux dan Kali Linux secara virtual. Perangkat lunak hypervisor yang dapat digunakan antara
 lain:
-● VirtualBox
-● VMware Workstation Player
-● UTM
+* VirtualBox
+* VMware Workstation Player
+* UTM
 
 Adapun salah satu container yang dapat digunakan ialah Docker, sebuah platform container yang cukup populer dan relatif mudah digunakan. Dalam beberapa percobaan pada praktikum Keamanan Informasi, Docker memudahkan instalasi beberapa aplikasi dengan menyertakan dependensinya.
 
