@@ -121,9 +121,11 @@ Berikut ini adalah langkah-langkah untuk menginstal Gobuster.
 
 **Pada sistem operasi Linux (Ubuntu/Debian-based):**
 1. Buka terminal dan jalankan perintah berikut untuk memperbarui package list:
+
 `sudo apt-get update`
 
 1. Jalankan perintah berikut untuk menginstal Gobuster:
+
 `sudo apt-get install gobuster`
 
 1. Tunggu proses instalasi selesai.
