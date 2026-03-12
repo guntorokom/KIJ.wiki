@@ -1,1 +1,7 @@
-Welcome to the KIJ wiki!
+Selamat datang pada Modul Praktikum Keamanan Informasi dan Jaringan. Modul ini disusun sebagai panduan bagi mahasiswa dalam memahami konsep dasar serta penerapan praktik keamanan informasi dan jaringan komputer secara sistematis. Seiring dengan perkembangan teknologi informasi dan meningkatnya ketergantungan terhadap sistem digital, keamanan informasi menjadi aspek yang sangat penting dalam menjaga kerahasiaan, integritas, dan ketersediaan data.
+
+Melalui modul praktikum ini, mahasiswa diharapkan dapat mempelajari berbagai konsep dasar keamanan jaringan serta melakukan simulasi dan percobaan secara langsung menggunakan berbagai tools dan platform yang umum digunakan dalam bidang keamanan siber. Kegiatan praktikum dirancang agar mahasiswa tidak hanya memahami teori, tetapi juga mampu mengidentifikasi potensi kerentanan sistem, melakukan analisis keamanan, serta memahami cara mitigasi terhadap berbagai jenis ancaman yang dapat terjadi pada sistem jaringan.
+
+Modul ini mencakup beberapa kegiatan praktikum seperti instalasi lingkungan virtualisasi, penggunaan sistem operasi berbasis Linux untuk keamanan jaringan, serta pemanfaatan berbagai tools analisis keamanan yang digunakan dalam proses pengujian keamanan sistem. Dengan mengikuti setiap langkah praktikum yang terdapat dalam modul ini, mahasiswa diharapkan mampu mengembangkan keterampilan analitis dan teknis dalam bidang keamanan informasi dan jaringan.
+
+Akhir kata, diharapkan modul praktikum ini dapat menjadi sarana pembelajaran yang efektif dalam meningkatkan pemahaman dan kompetensi mahasiswa dalam bidang keamanan informasi dan jaringan, serta mempersiapkan mahasiswa untuk menghadapi berbagai tantangan keamanan siber di dunia teknologi informasi yang terus berkembang.
