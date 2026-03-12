@@ -98,18 +98,20 @@ Langkah-langkah instalasi Docker (ketika OS Linux sudah dijalankan)
 
 Instalasi sistem operasi Ubuntu Linux dapat dilakukan dalam beberapa macam opsi, antara lain:
 
-* **Virtual Machine (VM)**
+**Virtual Machine (VM)**
 
 Menginstal Ubuntu di dalam software virtualisasi seperti VirtualBox dan sejenisnya mempunyai kelebihan berupa mudah dikonfigurasi dan dihapus, tidak perlu memodifikasi partisi fisik storage, serta dapat menjalankan beberapa sistem operasi secara bersamaan. Namun, cara ini membutuhkan resource komputer yang lebih banyak.
 
-* **Dual Boot**
+**Dual Boot**
 
 Opsi ini ditempuh dengan jalan menginstal Ubuntu di partisi storage drive yang sama dengan sistem operasi lain (misalnya Windows). Kelebihan opsi ini ialah kinerja Ubuntu optimal karena dapat mengakses hardware komputer secara langsung.
 
-* **Live USB/CD**
+**Live USB/CD**
+
 Menjalankan Ubuntu dari USB/CD tanpa instalasi permanen. Cocok untuk mencoba Ubuntu sebelum instalasi.
 
-* **Cloud Server**
+**Cloud Server**
+
 Menginstal Ubuntu di server cloud seperti AWS, Azure, atau Google Cloud Platform. Cocok untuk pengguna yang ingin menggunakan Ubuntu untuk hosting web atau aplikasi lainnya.
 
 Lakukan instalasi yang sesuai dengan kebutuhan percobaan dan kapasitas komputer yang
