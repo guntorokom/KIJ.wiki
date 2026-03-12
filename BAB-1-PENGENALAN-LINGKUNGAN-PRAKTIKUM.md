@@ -129,15 +129,9 @@ Berikut ini adalah langkah-langkah untuk menginstal Gobuster.
 1. Tunggu proses instalasi selesai.
 
 **1.5. KESIMPULAN**
-Pada bagian ini, tulislah kesimpulan apa saja yang didapat dari hasil melaksanakan kegiatan-kegiatan pada bab ini.> 
+Pada bagian ini, tulislah kesimpulan apa saja yang didapat dari hasil melaksanakan kegiatan-kegiatan pada bab ini.
 
-\`\`\`
-
-
-Tulis Disini
-
-
-\`\`\`
+> Tuliskan jawaban atau isi laporan di sini
 
 **1.6. EVALUASI**
 1. Jelaskan mengapa bisa jadi terdapat beberapa metode yang berbeda untuk mewujudkan instalasi suatu software/platform yang sama.
