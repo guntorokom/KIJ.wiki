@@ -82,10 +82,10 @@ berikut:
 1. Klik dua kali pada ikon UTM untuk menjalankannya.
 
 Langkah-langkah instalasi Docker (ketika OS Linux sudah dijalankan)
-Buka terminal pada sistem operasi Linux.
-Pada terminal, lakukan instalasi git:
+1. Buka terminal pada sistem operasi Linux.
+1. Pada terminal, lakukan instalasi git:
 `sudo apt install git`
-Lakukan instalasi docker-compose dengan perintah:
+1. Lakukan instalasi docker-compose dengan perintah:
 `sudo apt install docker-compose`
 
 **Instalasi Ubuntu Linux**
@@ -97,43 +97,40 @@ Menginstal Ubuntu di dalam software virtualisasi seperti VirtualBox dan sejenisn
 * **Dual Boot**
 Opsi ini ditempuh dengan jalan menginstal Ubuntu di partisi storage drive yang sama dengan sistem operasi lain (misalnya Windows). Kelebihan opsi ini ialah kinerja Ubuntu optimal karena dapat mengakses hardware komputer secara langsung.
 
-* Live USB/CD
+* **Live USB/CD**
 Menjalankan Ubuntu dari USB/CD tanpa instalasi permanen. Cocok untuk mencoba Ubuntu sebelum instalasi.
 
-* Cloud Server
+* **Cloud Server**
 Menginstal Ubuntu di server cloud seperti AWS, Azure, atau Google Cloud Platform. Cocok untuk pengguna yang ingin menggunakan Ubuntu untuk hosting web atau aplikasi lainnya.
 
 Lakukan instalasi yang sesuai dengan kebutuhan percobaan dan kapasitas komputer yang
 hendak digunakan.
 
-Instalasi Kali Linux
-1. Kunjungi situs web resmi Kali Linux (https://www.kali.org) dan unduh file ISO terbaru
-yang sesuai dengan kebutuhan. Selain menyediakan file ISO, situs web Kali Linux juga
-menyediakan “pre-built images” untuk dapat secara langsung dijalankan pada aplikasi
-virtual machine.
-2. Gunakan file ISO hasil unduhan Anda untuk melakukan booting pada perangkat tempat
-Kali Linux hendak diinstal.
-3. Ikuti petunjuk di layar untuk menyelesaikan proses instalasi. Anda akan diminta untuk
-memilih partisi hard disk, mengatur password, konfigurasi jaringan, dan sebagainya.
-4. Setelah instalasi, penting untuk melakukan update sistem untuk memastikan bahwa
-Anda memiliki software terbaru dan keamanan yang optimal.
-5. Anda dapat pula menginstal software tambahan yang Anda butuhkan dari repository Kali
-Linux.
-Instalasi Gobuster
+**Instalasi Kali Linux**
+1. Kunjungi situs web resmi Kali Linux (https://www.kali.org) dan unduh file ISO terbaru yang sesuai dengan kebutuhan. Selain menyediakan file ISO, situs web Kali Linux juga menyediakan “pre-built images” untuk dapat secara langsung dijalankan pada aplikasi virtual machine.
+1. Gunakan file ISO hasil unduhan Anda untuk melakukan booting pada perangkat tempat Kali Linux hendak diinstal.
+1. Ikuti petunjuk di layar untuk menyelesaikan proses instalasi. Anda akan diminta untuk memilih partisi hard disk, mengatur password, konfigurasi jaringan, dan sebagainya.
+1. Setelah instalasi, penting untuk melakukan update sistem untuk memastikan bahwa Anda memiliki software terbaru dan keamanan yang optimal.
+1. Anda dapat pula menginstal software tambahan yang Anda butuhkan dari repository Kali Linux.
+
+**Instalasi Gobuster**
 Berikut ini adalah langkah-langkah untuk menginstal Gobuster.
-1. 2. Kunjungi halaman github Gobuster di https://github.com/OJ/gobuster.
-Buka bagian “Easy Installation” (https://github.com/OJ/gobuster#easy-installation).
-3. Ikuti petunjuk yang diberikan.
-Pada sistem operasi Linux (Ubuntu/Debian-based):
+1. Kunjungi halaman github Gobuster di https://github.com/OJ/gobuster.
+1. Buka bagian “Easy Installation” (https://github.com/OJ/gobuster#easy-installation).
+1. Ikuti petunjuk yang diberikan.
+
+**Pada sistem operasi Linux (Ubuntu/Debian-based):**
 1. Buka terminal dan jalankan perintah berikut untuk memperbarui package list:
-sudo apt-get update
-2. Jalankan perintah berikut untuk menginstal Gobuster:
-sudo apt-get install gobuster
-3. Tunggu proses instalasi selesai.
-1.5. KESIMPULAN
-Pada bagian ini, tulislah kesimpulan apa saja yang didapat dari hasil melaksanakan
-kegiatan-kegiatan pada bab ini.
-1.6. EVALUASI
-1. Jelaskan mengapa bisa jadi terdapat beberapa metode yang berbeda untuk
-mewujudkan instalasi suatu software/platform yang sama.
-2. Jelaskan keunggulan dan kelemahan metode virtualisasi.
+`sudo apt-get update`
+
+1. Jalankan perintah berikut untuk menginstal Gobuster:
+`sudo apt-get install gobuster`
+
+1. Tunggu proses instalasi selesai.
+
+**1.5. KESIMPULAN**
+Pada bagian ini, tulislah kesimpulan apa saja yang didapat dari hasil melaksanakan kegiatan-kegiatan pada bab ini.> 
+
+**1.6. EVALUASI**
+1. Jelaskan mengapa bisa jadi terdapat beberapa metode yang berbeda untuk mewujudkan instalasi suatu software/platform yang sama.
+1. Jelaskan keunggulan dan kelemahan metode virtualisasi.
