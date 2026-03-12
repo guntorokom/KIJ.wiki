@@ -4,6 +4,7 @@ Bab ini membahas tentang lingkungan percobaan yang digunakan dalam praktikum Kea
 **1.1. DASAR TEORI**
 
 **Virtualisasi**
+
 Ada kalanya, upaya mewujudkan entitas-entitas seperti server, jaringan, host, sistem operasi, dan sebagainya secara fisik untuk memenuhi kebutuhan sistem mengalami kendala dan keterbatasan. Virtualisasi merupakan sebuah cara merepresentasikan entitas-entitas tersebut secara virtual, bukan secara fisik, di dalam perangkat fisik dengan kapasitas yang sesuai.
 
 Virtualisasi dapat dilaksanakan dalam berbagai platform yang berbeda, seperti:
@@ -39,7 +40,8 @@ Gobuster melakukan brute force pada direktori dan file pada suatu website dengan
 1. Mahasiswa memahami cara kerja beberapa tools yang dapat digunakan dalam praktikum
 1. Mahasiswa memahami cara instalasi beberapa tools yang dapat digunakan dalam praktikum
 
-1.3. ALAT DAN BAHAN
+**1.3. ALAT DAN BAHAN**
+
 Dalam rangka melaksanakan langkah-langkah praktikum yang terdapat pada bab ini, peserta praktikum perlu menyiapkan beberapa perangkat berikut:
 * Perangkat komputer Desktop/Laptop dengan kapasitas RAM minimum 8 GB dan storage yang cukup longgar
 * Koneksi internet
